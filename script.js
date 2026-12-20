@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Tanjai Project — Shared JavaScript
+   Thanjai Project — Shared JavaScript
    1. Contact email setting
    2. Footer year
    3. Sticky header state
@@ -18,7 +18,7 @@
      from the contact form. Then update the two mailto links and the visible
      email address in contact.html so they match.
      ------------------------------------------------------------------------ */
-  const CONTACT_EMAIL = "hello@tanjaiproject.com";
+  const CONTACT_EMAIL = "hello@thanjaiproject.com";
 
   const prefersReducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
@@ -222,11 +222,11 @@
       const message = String(formData.get("message") || "").trim();
 
       const subject = rawSubject
-        ? `Tanjai Project inquiry: ${rawSubject}`
-        : "Tanjai Project inquiry";
+        ? `Thanjai Project inquiry: ${rawSubject}`
+        : "Thanjai Project inquiry";
 
       const body = [
-        "Hi Tanjai Project team,",
+        "Hi Thanjai Project team,",
         "",
         message,
         "",
